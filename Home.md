@@ -1,3 +1,3 @@
-Welcome to the architecture-wiki wiki!
+Welcome to the deployment wiki!
 
 * [Setting up minikube](minikube-setup)
